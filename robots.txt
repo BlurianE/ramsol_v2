@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /_scraper/
+Disallow: /api/
+Disallow: /sincronizar-menu.php
+Disallow: /*.backup.html
+Disallow: /index.wp-backup.html
+
+Sitemap: https://ramsol.com/sitemap.xml

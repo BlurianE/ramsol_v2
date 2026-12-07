@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Catálogos Ramsol | Colecciones ZeroMadera Waterproof</title>
   <meta name="description" content="Descarga los catálogos Ramsol: pérgolas FilterSol y Prolen Bambú, Space Terraza Loft, comedores, salas, tumbonas, gazebos y la nueva colección ZERO | ONE.">
-  <link rel="canonical" href="catalogos.html">
+  <link rel="canonical" href="https://ramsol.com/catalogos.html">
   <link rel="icon" href="images/Muebles_Todo_Terreno_Ramsol_ZeroMadera_Waterproof_mainlogo_01-1-1-1.png" type="image/png">
 
   <!-- OpenGraph -->
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Catálogos Ramsol | Colecciones ZeroMadera Waterproof">
   <meta property="og:description" content="Descarga los catálogos Ramsol: pérgolas FilterSol y Prolen Bambú, Space Terraza Loft, comedores, salas, tumbonas, gazebos y la nueva colección ZERO | ONE.">
-  <meta property="og:image" content="images/Ramsol_Header_Catalogos_01-e1779737567703.jpg">
+  <meta property="og:image" content="https://ramsol.com/images/Ramsol_Header_Catalogos_01-e1779737567703.jpg">
   <meta property="og:url" content="https://ramsol.com/catalogos.html">
 
   <!-- Hojas de Estilo -->
@@ -22,6 +22,14 @@
   <link rel="stylesheet" href="css/ramsol-custom.css">
   <link rel="stylesheet" href="css/ramsol-header.css?v=2.0">
   <link rel="stylesheet" href="css/ramsol-landing.css?v=3.6">
+  <style>
+    [hidden] { display: none !important; }
+    .catalog-viewer-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+    .catalog-viewer-header .section-title { margin: 0; }
+    .catalog-viewer-frame { position: relative; width: 100%; height: 78vh; min-height: 420px; background: #f2f2f2; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; }
+    .catalog-viewer-frame iframe { width: 100%; height: 100%; border: 0; }
+    .catalog-viewer-placeholder { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; margin: 0; color: #666; text-align: center; padding: 1rem; }
+  </style>
 </head>
 <body>
   <!-- ==========================================================================
@@ -186,6 +194,21 @@
   </section>
   <main id="main-content">
 
+    <!-- VISOR DE CATÁLOGOS: abre el PDF dentro de la página -->
+    <section class="landing-section catalog-viewer-section" id="visor-catalogos" aria-label="Visor de catálogos">
+      <div class="container">
+        <div class="catalog-viewer-header">
+          <h2 class="section-title" id="catalogViewerTitle">Catálogos</h2>
+          <a id="catalogViewerDownload" href="#" class="btn btn-outline-dark btn-sm" download hidden><i class="fas fa-download"></i> Descargar PDF</a>
+        </div>
+        <div class="catalog-viewer-frame">
+          <iframe id="catalogViewer" title="Visor de catálogo" src="about:blank"></iframe>
+          <p class="catalog-viewer-placeholder" id="catalogViewerPlaceholder">Elige un catálogo para verlo aquí.</p>
+        </div>
+      </div>
+    </section>
+
+
     <!-- SECCIÓN 1: CATÁLOGOS -->
     <section class="landing-section">
       <div class="container">
@@ -198,66 +221,66 @@
         <div class="catalog-cover-grid">
 
           <article class="catalog-cover-card">
-            <a href="https://ramsol.com/Catalogos/Pergola_FilterSol_ZeroLluvia_Ramsol.pdf" target="_blank" rel="noopener noreferrer" class="catalog-cover-media">
+            <a href="catalogos/Pergola_FilterSol_ZeroLluvia_Ramsol.pdf" data-catalog-open="catalogos/Pergola_FilterSol_ZeroLluvia_Ramsol.pdf" data-catalog-title="Pérgola FilterSol ZeroLluvia" target="_blank" rel="noopener noreferrer" class="catalog-cover-media">
               <img src="images/Image_Pergolas_FilterSol_ZeroLluvia_Ramsol_01.jpg" alt="Catálogo Pérgolas FilterSol ZeroLluvia Ramsol" width="1000" height="1400" loading="lazy">
             </a>
             <div class="catalog-cover-actions">
-              <a href="https://ramsol.com/Catalogos/Pergola_FilterSol_ZeroLluvia_Ramsol.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <a href="catalogos/Pergola_FilterSol_ZeroLluvia_Ramsol.pdf" data-catalog-open="catalogos/Pergola_FilterSol_ZeroLluvia_Ramsol.pdf" data-catalog-title="Pérgola FilterSol ZeroLluvia" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                 <i class="fas fa-file-pdf"></i> Ver Catálogo
               </a>
             </div>
           </article>
 
           <article class="catalog-cover-card">
-            <a href="https://ramsol.com/Catalogos/Pergola_Prolen-Bambu_Ramsol.pdf" target="_blank" rel="noopener noreferrer" class="catalog-cover-media">
+            <a href="catalogos/Pergola_Prolen-Bambu_Ramsol.pdf" data-catalog-open="catalogos/Pergola_Prolen-Bambu_Ramsol.pdf" data-catalog-title="Pérgola Prolen Bambú" target="_blank" rel="noopener noreferrer" class="catalog-cover-media">
               <img src="images/Image_Pergolas_Prolen-Bambu_Ramsol_01.jpg" alt="Catálogo Pérgolas Prolen Bambú Ramsol" width="1000" height="1400" loading="lazy">
             </a>
             <div class="catalog-cover-actions">
-              <a href="https://ramsol.com/Catalogos/Pergola_Prolen-Bambu_Ramsol.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <a href="catalogos/Pergola_Prolen-Bambu_Ramsol.pdf" data-catalog-open="catalogos/Pergola_Prolen-Bambu_Ramsol.pdf" data-catalog-title="Pérgola Prolen Bambú" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                 <i class="fas fa-file-pdf"></i> Ver Catálogo
               </a>
             </div>
           </article>
 
           <article class="catalog-cover-card">
-            <a href="https://ramsol.com/Catalogos/Space_Terraza-Loft_Ramsol.pdf" target="_blank" rel="noopener noreferrer" class="catalog-cover-media">
+            <a href="catalogos/Space_Terraza-Loft_Ramsol.pdf" data-catalog-open="catalogos/Space_Terraza-Loft_Ramsol.pdf" data-catalog-title="Space Terraza Loft" target="_blank" rel="noopener noreferrer" class="catalog-cover-media">
               <img src="images/Image_Space_Terraza-Loft_Ramsol_01.jpg" alt="Catálogo Space Terraza Loft Ramsol" width="1000" height="1400" loading="lazy">
             </a>
             <div class="catalog-cover-actions">
-              <a href="https://ramsol.com/Catalogos/Space_Terraza-Loft_Ramsol.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <a href="catalogos/Space_Terraza-Loft_Ramsol.pdf" data-catalog-open="catalogos/Space_Terraza-Loft_Ramsol.pdf" data-catalog-title="Space Terraza Loft" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                 <i class="fas fa-file-pdf"></i> Ver Catálogo
               </a>
             </div>
           </article>
 
           <article class="catalog-cover-card">
-            <a href="https://ramsol.com/Catalogos/Comedores_Todo-Terreno_Mesas-Sillas_Ramsol.pdf" target="_blank" rel="noopener noreferrer" class="catalog-cover-media">
+            <a href="catalogos/Comedores_Todo-Terreno_Mesas-Sillas_Ramsol.pdf" data-catalog-open="catalogos/Comedores_Todo-Terreno_Mesas-Sillas_Ramsol.pdf" data-catalog-title="Comedores Ramsol" target="_blank" rel="noopener noreferrer" class="catalog-cover-media">
               <img src="images/Image_Muebles_Comedores_Ramsol_01.jpg" alt="Catálogo Comedores Todo Terreno Ramsol" width="1000" height="1400" loading="lazy">
             </a>
             <div class="catalog-cover-actions">
-              <a href="https://ramsol.com/Catalogos/Comedores_Todo-Terreno_Mesas-Sillas_Ramsol.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <a href="catalogos/Comedores_Todo-Terreno_Mesas-Sillas_Ramsol.pdf" data-catalog-open="catalogos/Comedores_Todo-Terreno_Mesas-Sillas_Ramsol.pdf" data-catalog-title="Comedores Ramsol" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                 <i class="fas fa-file-pdf"></i> Ver Catálogo
               </a>
             </div>
           </article>
 
           <article class="catalog-cover-card">
-            <a href="https://ramsol.com/Catalogos/Salas_Todo-Terreno_Ramsol.pdf" target="_blank" rel="noopener noreferrer" class="catalog-cover-media">
+            <a href="catalogos/Salas_Todo-Terreno_Ramsol.pdf" data-catalog-open="catalogos/Salas_Todo-Terreno_Ramsol.pdf" data-catalog-title="Salas y Sillones" target="_blank" rel="noopener noreferrer" class="catalog-cover-media">
               <img src="images/Image_Muebles_Salas-y-Sillones_Ramsol_01.jpg" alt="Catálogo Salas y Sillones Todo Terreno Ramsol" width="1000" height="1400" loading="lazy">
             </a>
             <div class="catalog-cover-actions">
-              <a href="https://ramsol.com/Catalogos/Salas_Todo-Terreno_Ramsol.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <a href="catalogos/Salas_Todo-Terreno_Ramsol.pdf" data-catalog-open="catalogos/Salas_Todo-Terreno_Ramsol.pdf" data-catalog-title="Salas y Sillones" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                 <i class="fas fa-file-pdf"></i> Ver Catálogo
               </a>
             </div>
           </article>
 
           <article class="catalog-cover-card">
-            <a href="https://ramsol.com/Catalogos/Tumbonas-y-Gazebos_ZeroMadera_Ramsol.pdf" target="_blank" rel="noopener noreferrer" class="catalog-cover-media">
+            <a href="catalogos/Tumbonas-y-Gazebos_ZeroMadera_Ramsol.pdf" data-catalog-open="catalogos/Tumbonas-y-Gazebos_ZeroMadera_Ramsol.pdf" data-catalog-title="Tumbonas y Gazebos" target="_blank" rel="noopener noreferrer" class="catalog-cover-media">
               <img src="images/Image_Muebles_Tumbonas-y-Gazebos_Ramsol_01.jpg" alt="Catálogo Tumbonas y Gazebos ZeroMadera Ramsol" width="1000" height="1400" loading="lazy">
             </a>
             <div class="catalog-cover-actions">
-              <a href="https://ramsol.com/Catalogos/Tumbonas-y-Gazebos_ZeroMadera_Ramsol.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <a href="catalogos/Tumbonas-y-Gazebos_ZeroMadera_Ramsol.pdf" data-catalog-open="catalogos/Tumbonas-y-Gazebos_ZeroMadera_Ramsol.pdf" data-catalog-title="Tumbonas y Gazebos" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                 <i class="fas fa-file-pdf"></i> Ver Catálogo
               </a>
             </div>
@@ -277,7 +300,7 @@
           <div class="zero-one-info-col">
             <span class="section-badge" style="margin-bottom: 0;">¡NUEVA COLECCIÓN!</span>
             <img src="images/Silla_Zero-One_Ramsol_WEB.png" alt="ZERO | ONE Signature by Ramsol" style="max-width: 260px; width: 100%; height: auto;">
-            <a href="https://ramsol.com/Catalogos/Ramsol_Zero-One.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            <a href="catalogos/Ramsol_Zero-One.pdf" data-catalog-open="catalogos/Ramsol_Zero-One.pdf" data-catalog-title="ZERO | ONE" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
               <i class="fas fa-file-pdf"></i> Ver Catálogo
             </a>
           </div>
@@ -390,5 +413,26 @@
 
   <script src="js/ramsol-main.js?v=3.2"></script>
 
+<script>
+(function () {
+  var viewer = document.getElementById('catalogViewer');
+  var title = document.getElementById('catalogViewerTitle');
+  var dl = document.getElementById('catalogViewerDownload');
+  var ph = document.getElementById('catalogViewerPlaceholder');
+  var section = document.getElementById('visor-catalogos');
+  document.querySelectorAll('[data-catalog-open]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var file = a.getAttribute('data-catalog-open');
+      title.textContent = a.getAttribute('data-catalog-title') || 'Catálogo';
+      viewer.src = file + '#toolbar=1';
+      dl.href = file;
+      dl.hidden = false;
+      ph.hidden = true;
+      section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+})();
+</script>
 </body>
 </html>
